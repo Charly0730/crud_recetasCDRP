@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Platillos CDRP</title>
+    </head>
+    <body>
+        <header>
+            <div>
+                {% if user.is_authenticated %}
+                <a href="{% url 'logout' %}">Cerrar sesión</a>
+                {% else %}
+                <a href="{% url 'login' %}">Iniciar sesión</a>
+                {% endif %}
+            </div>
+        </header>
+        <div class="container">
+            <h1>Listas de Chefs</h1>
+            <form method="get">
+                <input type="text" name="q" placeholder="Buscar chef">
+                <button type="submit">Buscar</button>
+            </form>
+            <table border="1">
+                <thead>
+                    <tr>
+                        <th>Nombre</th>
+                        <th>Apellidos</th>
+                        <th>Fecha de nac.</th>
+                        {% if user.is_authenticated %}
+                        <th colspan="2">Opciones</th>
+                        {% endif %}
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for platillo in platillos %}
+                        <tr>
+                            <td>{{ platillo.nombre }}</td>
+                            <td>{{ platillo.apellidos }}</td>
+                            <td>{{ platillo.fecha_nac }}</td>
+                            {% if user.is_authenticated %}
+                            <td><a href="{% url 'update_platillo' platillo.pk %}">Editar</a></td>
+                            <td><a href="{% url 'delete_platillo' platillo.pk %}">Eliminar</a></td>
+                            {% endif %}
+                        </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+            {% if user.is_authenticated %}
+            <a href="{% url 'create_platillo' %}">Agregar Chef</a>
+            {% endif %}
+            <a href="{% url 'generar_pdf_chef' %}?q={{ request.GET.q }}">Generar PDF</a>
+        </div>
+    </body>
+</html>
