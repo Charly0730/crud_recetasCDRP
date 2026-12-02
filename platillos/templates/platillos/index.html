@@ -4,8 +4,9 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>Receta: Tu sitio para encontrar las recetas más deliciosas</title>
-        <link rel="stylesheet" href="estilos.css">
-        <link rel="stylesheet" href="boxicons.min.css">
+        {% load static %}
+        <link rel="stylesheet" href="{% static 'estilos.css' %}">
+        <link rel="stylesheet" href="{% static 'boxicons.min.css' %}">
         <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
         <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css">
     </head>
@@ -149,7 +150,7 @@
         <script src="https://unpkg.com/typed.js@3.0.0/dist/typed.umd.js"></script>
         <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
         <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
-        <script src="js/script.js"></script>
+        <script src="{% static 'js/script.js' %}"></script>
         <script>
             AOS.init();
         </script>
