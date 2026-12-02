@@ -95,6 +95,9 @@ def generar_pdf_chef(request):
     fecha_generacion = datetime.date.today().strftime("%d/%m/%Y")
     pdf.drawString(30,20, f"Fecha de generación: {fecha_generacion}")
     
+    pdf.setFont("Helvetica", 8)
+    pdf.drawString(250, 10, "Reporte generado el " + fecha_generacion)
+    
     pdf.showPage()
     pdf.save()
     return response
