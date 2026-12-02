@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Receta: Tu sitio para encontrar las recetas más deliciosas</title>
+        <link rel="stylesheet" href="estilos.css">
+        <link rel="stylesheet" href="boxicons.min.css">
+        <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css">
+    </head>
+    <body>
+        <header>
+            <h1>Plataforma de Recetas</h1>
+            <a href="#" class="logo">Recetas</a>
+            <nav class="menu">
+                <a href="#home">Inicio</a>
+                <a href="#recetas">Recetas</a>
+                <a href="#ingredientes">Ingredientes</a>
+                <a href="#contacto" class="Contacto">Contacto</a>
+            </nav>
+            <div class="menu2">
+                <a href="#"><i class='bxl-instagram-alt'></i></a>
+                <a href="#"><i class='bxl-facebook-square'></i></a>
+                <button class="bx bx-menu" id="menu-icon" type="button" aria-label="Abrir menú" aria-expanded="false"></button>
+            </div>
+        </header>
+
+                <main>
+            <section class="hero" id="home">
+                <div class="hero-text" data-aos="fade-up">
+                    <h5 id="typed">Encuentra</h5>
+                    <h1>Tu proxima receta</h1>
+                    <p>
+                        Descubre nuevas recetas<br>
+                        Conoce los ingredientes que necesitas
+                    </p>
+                    <a href="#" class="btn">Crea tu cuenta</a>
+                </div>
+            </section>
+
+            <section class="Columnas" id="recetas">
+                <div data-aos="zoom-in-up" class="col-content">
+                    <div class="row">
+                        <div class="row-img">
+                            <img src="img/libro.jpg" alt="libro">
+                        </div>
+                        <h4>Recetas más buscadas</h4>
+                    </div>
+
+                    <div data-aos="zoom-in-left" class="row">
+                        <div class="row-img">
+                            <img src="img/postres.jpg" alt="postres">
+                        </div>
+                        <h4>Recetas mejores postres</h4>
+                    </div>
+
+                    <div data-aos="zoom-in-down" class="row">
+                        <div class="row-img">
+                            <img src="img/verduras.jpg" alt="verduras">
+                        </div>
+                        <h4>Verduras</h4>
+                    </div>
+                </div>
+            </section>
+
+            <section class="aviso" id="ingredientes">
+                <div class="aviso-img">
+                    <img src="img/aviso.jpg" alt="Recetas">
+                </div>
+                <div class="aviso-text">
+                    <h5>Ingredientes para cocinar rico y saludable</h5>
+                    <h2>Todo empieza con buenos ingredientes</h2>
+                    <p>Explora ingredientes frescos y descubre nuevas ideas para preparar tus recetas favoritas.</p>
+                    <a href="#recetas" class="btn">Descubre recetas</a>
+                </div>
+            </section>
+
+            <section class="contacto-seccion" id="contacto">
+                <h2>Contáctanos</h2>
+                <p>¿Tienes dudas o quieres más información? Escríbenos.</p>
+
+                <form id="form-contacto" class="form-contacto">
+                    <div class="form-grupo">
+                        <label for="nombre">Nombre:</label>
+                        <input type="text" id="nombre" name="nombre" placeholder="Tu nombre">
+                    </div>
+
+                    <div class="form-grupo">
+                        <label for="email">Correo Electrónico:</label>
+                        <input type="email" id="email" name="email" placeholder="tucorreo@ejemplo.com">
+                    </div>
+
+                    <div class="form-grupo">
+                        <label for="mensaje">Mensaje:</label>
+                        <textarea id="mensaje" name="mensaje" rows="4" placeholder="Escribe tu mensaje aquí..."></textarea>
+                    </div>
+
+                    <button type="submit" class="btn">Enviar</button>
+                    <p id="mensaje-alerta" style="margin-top: 15px; font-weight: bold;"></p>
+                </form>
+            </section>
+
+            <section>
+                <div class="swiper">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide">
+                            <article class="categoria-receta">
+                                <img class="cat-receta-imagen" src="img/img_cat_receta.jpg" alt="Receta">
+                                <div class="categoria-receta-content">
+                                    <h3>Recetas</h3>
+                                    <p>Recetas para todos los gustos: desayunos, comidas, cenas y postres</p>
+                                    <a href="#" class="categoria-receta-link">Explorar más recetas</a>
+                                </div>
+                            </article>
+                        </div>
+
+                        <div class="swiper-slide">
+                            <article class="categoria-receta">
+                                <img class="cat-receta-imagen" src="img/receta1.jpg" alt="Receta 1">
+                                <div class="categoria-receta-content">
+                                    <h3>Sabores del hogar</h3>
+                                    <p>Recetas fáciles, rápidas y llenas de sabor para cada día.</p>
+                                    <a href="#" class="categoria-receta-link">Ver recetas</a>
+                                </div>
+                            </article>
+                        </div>
+
+                        <div class="swiper-slide">
+                            <article class="categoria-receta">
+                                <img class="cat-receta-imagen" src="img/receta2.jpg" alt="Receta 2">
+                                <div class="categoria-receta-content">
+                                    <h3>Postres irresistibles</h3>
+                                    <p>Descubre ideas dulces para compartir en familia y con amigos.</p>
+                                    <a href="#" class="categoria-receta-link">Explorar más</a>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+
+                    <div class="swiper-pagination"></div>
+                    <div class="swiper-button-prev"></div>
+                    <div class="swiper-button-next"></div>
+                    <div class="swiper-scrollbar"></div>
+                </div>
+            </section>
+        </main>
+
+        <script src="https://unpkg.com/typed.js@3.0.0/dist/typed.umd.js"></script>
+        <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+        <script src="js/script.js"></script>
+        <script>
+            AOS.init();
+        </script>
+    </body>
+</html>
