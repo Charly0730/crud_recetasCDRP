@@ -6,7 +6,7 @@ if (header) {
     });
 }
 
-const imagenes = [
+const imagenes = window.HERO_IMAGES || [
         "{% static 'platillos/img/receta1.jpg' %}",
         "{% static 'platillos/img/receta2.jpg' %}",
         "{% static 'platillos/img/receta3.jpg' %}",
