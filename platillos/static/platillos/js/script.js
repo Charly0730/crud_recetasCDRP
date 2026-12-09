@@ -7,18 +7,18 @@ if (header) {
 }
 
 const imagenes = [
-    'img/receta1.jpg',
-    'img/receta2.jpg',
-    'img/receta3.jpg',
-    'img/receta4.jpg'
-];
+        "{% static 'platillos/img/receta1.jpg' %}",
+        "{% static 'platillos/img/receta2.jpg' %}",
+        "{% static 'platillos/img/receta3.jpg' %}",
+        "{% static 'platillos/img/receta4.jpg' %}"
+    ];
 
 const heroSection = document.querySelector('.hero');
 const intervalo = 5000;
 let indiceImagen = 0;
 
 function cambiarImagen() {
-    if (!heroSection) return;
+    if (!heroSection || imagenes.length === 0) return;
 
     heroSection.style.backgroundImage = `linear-gradient(
         rgba(137, 41, 73, 0.6),
