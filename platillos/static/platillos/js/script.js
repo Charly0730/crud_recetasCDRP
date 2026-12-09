@@ -6,12 +6,12 @@ if (header) {
     });
 }
 
-const imagenes = window.HERO_IMAGES || [
-        "{% static 'platillos/img/receta1.jpg' %}",
-        "{% static 'platillos/img/receta2.jpg' %}",
-        "{% static 'platillos/img/receta3.jpg' %}",
-        "{% static 'platillos/img/receta4.jpg' %}"
-    ];
+const imagenes = [
+    "/static/platillos/img/receta1.jpg",
+    "/static/platillos/img/receta2.jpg",
+    "/static/platillos/img/receta3.jpg",
+    "/static/platillos/img/receta4.jpg"
+];
 
 const heroSection = document.querySelector('.hero');
 const intervalo = 5000;
